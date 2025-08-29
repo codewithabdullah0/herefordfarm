@@ -1,0 +1,90 @@
+.gallery-banner-div1 {
+  height: 80vh;
+  padding-top: 230px;
+}
+
+.gallery-banner-text1{
+color: #000;
+font-family: Glamore;
+font-size: 170px;
+font-style: normal;
+font-weight: 400;
+line-height: 120px; /* 51.765% */
+text-align: center;
+}
+
+.gallery-banner-btn1{
+width: 360px;
+height: 78px;
+flex-shrink: 0;
+border-radius: 100px;
+background: #1E3321;
+color: #FFF;
+  font-family: "Gowun Batang", serif;
+font-size: 20px;
+font-style: normal;
+font-weight: 400;
+line-height: 88px; /* 440% */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 45px;
+}
+
+
+
+.gallery-img-rowdiv11{
+    row-gap: 20px;
+}
+
+.gallery-img-rowdiv11 .col-md-4.col-6{
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+}
+
+.gallery-img-rowdiv11 .col-md-12{
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+}
+
+
+
+
+
+
+@media screen and (max-width: 576px) {
+  .gallery-banner-div1 {
+  height: 57vh;
+  padding-top: 190px;
+}
+
+.gallery-banner-text1{
+font-size: 67px;
+line-height: 70px; /* 51.765% */
+text-align: center;
+}
+
+.gallery-banner-btn1{
+width: 250px;
+height: 60px;
+font-size: 18px;
+line-height: 88px; /* 440% */
+  margin-top: 25px;
+}
+
+
+.gallery-img-rowdiv11{
+    row-gap: 14px;
+}
+
+.gallery-img-rowdiv11 .col-md-4.col-6{
+    padding-left: 7px !important;
+    padding-right: 7px !important;
+}
+
+.gallery-img-rowdiv11 .col-md-12{
+    padding-left: 7px !important;
+    padding-right: 7px !important;
+}
+}
+

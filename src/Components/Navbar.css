@@ -1,0 +1,207 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter&display=swap");
+
+.navbar-div {
+  height: 120px;
+  position: absolute;
+  background-color: transparent;
+  padding-right: 0px;
+  padding-left: 0px;
+  padding-top: 28px;
+  width: 98%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9;
+  /* margin-top: 20px; */
+}
+
+.navbar-img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navbar-nav {
+  column-gap: 50px;
+}
+
+.navbar-brand {
+  margin-right: 0px !important;
+}
+
+.navbar-div2 {
+  display: flex;
+  justify-content: end;
+  padding-right: 50px;
+}
+
+.navbar-div3 {
+  display: flex;
+  justify-content: start;
+  padding-left: 50px;
+}
+
+.navbar-text1 {
+  color: #fff !important;
+  font-family: Inter;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.navbar-text1:hover {
+  color: #fff !important;
+  font-family: Inter;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.dark-navbar-text1 {
+  color: #000 !important;
+  font-family: Inter;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.dark-navbar-text1:hover {
+  color: #000 !important;
+  font-family: Inter;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.mobile-navbar-div1 {
+  background-color: #fff !important;
+  min-height: 80px;
+  padding-top: 10px;
+  padding-bottom: 8px;
+  padding-left: 15px;
+  padding-right: 15px;
+  position: absolute;
+  z-index: 999;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 10px 10px 35px rgba(0, 0, 0, 0.3);
+  border-radius: 80px;
+}
+
+@media screen and (max-width: 991px) {
+  .mobile-navbar-div1 {
+    display: block;
+    position: absolute;
+    width: 94%;
+    top: 14px;
+    left: 50%;
+    z-index: 9999;
+    transform: translatex(-50%);
+  }
+}
+
+.mobile-nav-toogler {
+  background: #faf7ca !important;
+  min-height: 70px;
+  width: 70px;
+  display: grid;
+  place-content: center;
+  place-items: center;
+  border-radius: 70px;
+}
+
+.mobile-nav-item .nav-link {
+  color: #000 !important;
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  margin-top: 15px;
+  margin-left: 0px !important;
+  text-align: left !important;
+}
+
+.mobile-nav-item .nav-link:hover {
+  color: #000 !important;
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.mobile-navbar-div2 {
+  border-radius: 7px;
+  background: #fff;
+  padding-top: 15px;
+  padding-bottom: 30px;
+  width: 100%;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  padding-right: 40px;
+  z-index: -10 !important;
+  padding-left: 40px;
+  display: none !important;
+  animation: fade 0.5s ease-in-out;
+}
+
+.mobile-navbar-div2.show {
+  background-color: #fff;
+  padding-top: 15px;
+  padding-bottom: 30px;
+  padding-left: 40px;
+  padding-right: 40px;
+  width: 100%;
+  position: absolute;
+  left: 0px;
+  top: 102.08px;
+  transition: none;
+  z-index: 9;
+  display: block !important;
+  animation: fade 0.5s ease-in-out;
+  border-radius: 7px;
+}
+
+@keyframes fade {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.mobile-nav-item.active .nav-link {
+  color: #feab02 !important;
+}
+
+@media screen and (max-width: 576px) {
+}
+
+.nav-btn-lin11 {
+  width: 24px;
+  border: 1.5px solid black;
+}
+
+.nav-btn-lin22 {
+  width: 24px;
+  border: 1.5px solid black;
+  margin-top: 5px;
+}
+
+.nav-phone-svg {
+  background: #faf7ca !important;
+  min-height: 70px;
+  width: 70px;
+  display: grid;
+  place-content: center;
+  place-items: center;
+  border-radius: 70px;
+}
